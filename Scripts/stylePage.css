@@ -1,0 +1,186 @@
+html
+{
+    box-sizing: border-box;
+}
+
+*,*::before,*::after
+{
+    box-sizing: inherit;
+}
+
+body
+{
+    margin: 0;
+    padding: 0;
+    font-family: 'arial';
+    min-height: 100vh;
+    background: #fffdfd;
+    color: #181d2f;
+}
+.container
+{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+header
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: #fffdfd;
+    padding: 0.1px 200px;
+    box-shadow: 2px 2px 2px #c7c3c3;
+    z-index: 1000;
+}
+
+header h3
+{
+    font-weight: bold;
+    font-size: 2em;
+    color: #181d2f;
+}
+
+.container
+{
+position: relative;
+top: 8em;
+}
+
+.container section
+{
+    padding-left: 200px;
+    padding-right: 150px;
+}
+
+p
+{
+    color: #181d2f;
+    font-size: 1.2em;
+}
+
+.container section .info:first-child h2
+{
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+.container section .info:first-child p
+{
+    font-size: 1.5em;
+    color: #181d2f;
+}
+
+.container section .info:nth-child(2) p
+{
+    color: #181d2f;
+    font-size: 1.2em;
+}
+
+.container section .info:nth-child(3) p
+{
+    color: #181d2f;
+    font-size: 1.2em;
+}
+
+.container section .info:nth-child(3) h2
+{
+    color: #181d2f;
+    font-size: 1.5em;
+}
+
+h4,h3
+{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+ul li
+{
+    line-height: 2.5em;
+}
+
+.container aside
+{
+    position: sticky;
+    top: 1em;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-right: 80px;
+}
+
+.container aside .consulter
+{
+    width: 70%;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px 2px #c7c3c3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container aside .consulter p
+{
+    font-size: 1.5em;
+    text-align: center;
+    color: #181d2f;
+    font-weight: bold;
+}
+
+.container aside .consulter a
+{
+    padding: 15px;
+    text-decoration: none;
+    background: darkcyan;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 10px;
+    width: 90%;
+    text-align: center;
+}
+
+.container aside .consulter a:hover
+{
+    background: rgb(2, 44, 44);
+}
+
+section
+{
+  
+}
+
+.container aside .sommaire
+{
+    width: 70%;
+    margin-top: 10px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 10px 2px #c7c3c3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-left: 10px solid darkcyan;
+}
+
+.container aside .sommaire ul li,a
+{
+    list-style: none;
+    text-decoration: none;
+    color: #181d2f;
+    line-height: 1.7em;
+
+}
+
+.container aside .sommaire ul li:first-child
+{
+    font-size: 1.3em;
+    font-weight: bold;
+}   
+

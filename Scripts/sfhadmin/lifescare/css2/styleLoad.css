@@ -1,0 +1,121 @@
+html
+{
+    box-sizing: border-box;
+}
+*,*::before,*::after
+{
+    box-sizing: inherit;
+}
+
+body
+{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    opacity: 0.8;
+}
+
+ img
+{
+    position: fixed;
+    opacity: 0.8;
+    visibility: hidden;
+    animation: zoom 100ms ease-in 1;
+    animation-fill-mode: forwards;
+    animation-delay: 1s;
+
+}
+
+.loader
+{
+    width: 100px;
+    height: 100px;
+    border-top: 7px solid #37af2b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    animation: loader 1s linear infinite;
+    box-shadow: 0 0 5px #37af2b;
+    opacity: 0.7;
+    visibility: hidden;
+    animation-delay: 1s;
+}
+
+.loader::after
+{
+    content: '';
+    position: absolute;
+    top: 35px;
+    left: 100%;
+    transform: translateX(-50%);
+    width: 15px;
+    height: 15px;
+    background: #37af2b;
+    border-radius: 50%;
+    z-index: 10;
+    box-shadow: 0 0 10px #37af2b,
+                0 0 20px #37af2b,
+                0 0 30px #37af2b,
+                0 0 40px #37af2b,
+                0 0 50px #37af2b,
+                0 0 60px #37af2b,
+                0 0 70px #37af2b,
+
+ 
+}
+
+.loader::before
+{
+    content: '';
+    position: absolute;
+    top: 35px;
+    left: 100%;
+    transform: translateX(-50%);
+    width: 15px;
+    height: 15px;
+    background: #37af2b;
+    border-radius: 50%;
+    z-index: 10;
+    box-shadow: 0 0 10px #37af2b,
+                0 0 20px #37af2b,
+                0 0 30px #37af2b,
+                0 0 40px #37af2b,
+                0 0 50px #37af2b,
+                0 0 60px #37af2b,
+                0 0 70px #37af2b,
+}
+
+
+@keyframes loader
+{
+   0%
+   {
+       visibility: visible;
+       transform: rotate(0);
+   }
+   100%
+   {
+       visibility: visible;
+       transform: rotate(1turn);
+   } 
+}
+
+@keyframes zoom
+{
+    0%
+    {
+        visibility: visible;
+        transform: scale(0.5);
+
+    }
+    100%
+    {
+        visibility: visible;
+
+    }
+
+}
